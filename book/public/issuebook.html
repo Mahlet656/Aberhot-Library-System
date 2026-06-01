@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abrehot Ethiopia - Issue Book</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- Sidebar (Same as previous) -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Abrehot Ethiopia</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="addbook.html"><i class="fa-solid fa-plus"></i> Add Books</a></li>
+            <li class="active"><a href="issuebook.html"><i class="fa-solid fa-hand-holding-book"></i> Issue Books</a></li>
+            <li><a href="return.html"><i class="fa-solid fa-rotate-left"></i> Return Books</a></li>
+            <li><a href="addstudent.html"><i class="fa-solid fa-user-plus"></i> Add Student</a></li>
+             <li><a href="viewstudent.html"><i class="fa-solid fa-user-plus"></i> View Student</a></li>
+            <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h2>Book Borrowing Transaction</h2>
+            <div class="user-info">
+                <span>New Issue</span>
+            </div>
+        </header>
+
+        <section class="form-container">
+            <div class="card form-card">
+                <div class="card-header" style="background: #e67e22;">
+                    <h3><i class="fa-solid fa-bookmark"></i> Issue Book to Student</h3>
+                </div>
+                <form id="issueBookForm">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>Student Enrollment No</label>
+                            <input type="text" id="enrollmentNo" required placeholder="e.g. ETS/123/15">
+                        </div>
+                        <div class="input-group">
+                            <label>Book ID / ISBN</label>
+                            <input type="text" id="bookId" required placeholder="Enter Book ID">
+                        </div>
+                        <div class="input-group">
+                            <label>Issue Date</label>
+                            <input type="date" id="issueDate" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Due Date</label>
+                            <input type="date" id="dueDate" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn-save" style="background: #e67e22;">
+                            <i class="fa-solid fa-paper-plane"></i> Confirm Issue
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Current Borrowing Preview (Optional) -->
+        <div id="issueStatus" style="margin-top: 20px; text-align: center; font-weight: bold;"></div>
+    </main>
+
+    <script src="issuebook.js"></script>
+</body>
+</html>

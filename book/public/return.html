@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abrehot Ethiopia - Return Book</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- Sidebar (Consistent with other pages) -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Abrehot Ethiopia</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="addbook.html"><i class="fa-solid fa-plus"></i> Add Books</a></li>
+            <li><a href="issuebook.html"><i class="fa-solid fa-hand-holding-book"></i> Issue Books</a></li>
+            <li class="active"><a href="return.html"><i class="fa-solid fa-rotate-left"></i> Return Books</a></li>
+            <li><a href="addstudent.html"><i class="fa-solid fa-user-plus"></i> Add Student</a></li>
+            <li><a href="viewstudent.html"><i class="fa-solid fa-user-plus"></i> view Student</a></li>
+            <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h2>Process Book Return</h2>
+            <div class="user-info"><span>Return & Fine Management</span></div>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section card" style="padding: 20px; margin-bottom: 20px;">
+            <div class="input-group" style="display: flex; gap: 10px; align-items: flex-end;">
+                <div style="flex: 1;">
+                    <label>Enter Student Enrollment No</label>
+                    <input type="text" id="searchEnrollment" placeholder="e.g. ETS/123/15">
+                </div>
+                <button onclick="searchBorrows()" class="btn-save" style="background: #3498db; width: auto;">
+                    <i class="fa-solid fa-magnifying-glass"></i> Find Issued Books
+                </button>
+            </div>
+        </section>
+
+        <!-- Results Table -->
+        <section class="results-section">
+            <div class="card">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Book ID</th>
+                            <th>Issue Date</th>
+                            <th>Due Date</th>
+                            <th>Status / Fine</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="borrowResults">
+                        <!-- Data populated by JS -->
+                        <tr><td colspan="5" style="text-align:center;">Enter enrollment number to see borrowed books</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="returnbook.js"></script>
+</body>
+</html>

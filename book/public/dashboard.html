@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abrhot Ethiopia - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using FontAwesome for icons like in your screenshots -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Abrehot Ethiopia</span>
+        </div>
+        <ul class="nav-links">
+            <li class="active"><a href="dashboard.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="addbook.html"><i class="fa-solid fa-plus"></i> Add Books</a></li>
+            <li><a href="issuebook.html"><i class="fa-solid fa-hand-holding-book"></i> Issue Books</a></li>
+            <li><a href="return.html"><i class="fa-solid fa-rotate-left"></i> Return Books</a></li>
+            <li><a href="addstudent.html"><i class="fa-solid fa-user-plus"></i> Add Student</a></li>
+            <li><a href="viewstudent.html"><i class="fa-solid fa-users"></i> View Student</a></li>
+            <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h2>Abrehot Library Dashboard</h2>
+            <div class="user-info">
+                <span>Welcome, <strong>Librarian</strong></span>
+                <i class="fa-solid fa-circle-user"></i>
+            </div>
+        </header>
+
+        <!-- Stats Cards (Section 3.1.1 Logic) -->
+        <section class="stats-container">
+            <div class="stat-card">
+                <div class="stat-icon blue"><i class="fa-solid fa-book"></i></div>
+                <div class="stat-info">
+                    <h3 id="totalBooks">0</h3>
+                    <p>Total Books</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon green"><i class="fa-solid fa-users"></i></div>
+                <div class="stat-info">
+                    <h3 id="totalStudents">0</h3>
+                    <p>Registered Students</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon orange"><i class="fa-solid fa-bookmark"></i></div>
+                <div class="stat-info">
+                    <h3 id="issuedBooks">0</h3>
+                    <p>Books Issued</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Activity Section -->
+        <section class="recent-activity">
+            <h3>Recent Transactions</h3>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Book ID</th>
+                        <th>Student Name</th>
+                        <th>Issue Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="transactionTable">
+                    <!-- Data will be loaded here via JS -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

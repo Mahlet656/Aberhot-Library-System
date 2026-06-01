@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abrehot Ethiopia - View Students</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- Sidebar (Consistent with system design) -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Abrehot Ethiopia</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="addbook.html"><i class="fa-solid fa-plus"></i> Add Books</a></li>
+            <li><a href="issuebook.html"><i class="fa-solid fa-hand-holding-book"></i> Issue Books</a></li>
+            <li><a href="return.html"><i class="fa-solid fa-rotate-left"></i> Return Books</a></li>
+            <li><a href="addstudent.html"><i class="fa-solid fa-user-plus"></i> Add Student</a></li>
+        
+            <li class="active"><a href="viewstudent.html"><i class="fa-solid fa-users"></i> View Student</a></li>
+            <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h2>Student Directory</h2>
+            <div class="search-box">
+                <input type="text" id="studentSearch" placeholder="Search by name or ID..." onkeyup="filterStudents()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </header>
+
+        <section class="results-section">
+            <div class="card">
+                <div class="card-header" style="background: #34495e; color: white; padding: 10px 20px;">
+                    <h3><i class="fa-solid fa-list-ul"></i> Registered Student Members</h3>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Enrollment No</th>
+                            <th>Full Name</th>
+                            <th>Department</th>
+                            <th>Semester</th>
+                            <th>Contact</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTableBody">
+                        <!-- Data will be loaded here from the database -->
+                        <tr><td colspan="6" style="text-align:center;">Loading students...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="viewstudent.js"></script>
+</body>
+</html>

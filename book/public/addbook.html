@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abrehot Ethiopia - Add Book</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- Sidebar (Same as Dashboard) -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Abrehot Ethiopia</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li class="active"><a href="addbook.html"><i class="fa-solid fa-plus"></i> Add Books</a></li>
+            <li><a href="issuebook.html"><i class="fa-solid fa-hand-holding-book"></i> Issue Books</a></li>
+            <li><a href="return.html"><i class="fa-solid fa-rotate-left"></i> Return Books</a></li>
+            <li><a href="addstudent.html"><i class="fa-solid fa-user-plus"></i> Add Student</a></li>
+            <li><a href="viewstudent.html"><i class="fa-solid fa-user-plus"></i> View Student</a></li>
+            <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h2>Manage Library Resources</h2>
+            <div class="user-info">
+                <span>Adding New Book</span>
+            </div>
+        </header>
+
+        <section class="form-container">
+            <div class="card form-card">
+                <div class="card-header">
+                    <h3><i class="fa-solid fa-square-plus"></i> Book Information</h3>
+                </div>
+                <form id="addBookForm">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>Book Title</label>
+                            <input type="text" id="title" required placeholder="e.g. Introduction to Algorithms">
+                        </div>
+                        <div class="input-group">
+                            <label>Author Name</label>
+                            <input type="text" id="author" required placeholder="e.g. Thomas H. Cormen">
+                        </div>
+                        <div class="input-group">
+                            <label>ISBN</label>
+                            <input type="text" id="isbn" required placeholder="13-digit number">
+                        </div>
+                        <div class="input-group">
+                            <label>Publication</label>
+                            <input type="text" id="publication" required placeholder="e.g. MIT Press">
+                        </div>
+                        <div class="input-group">
+                            <label>Purchase Date</label>
+                            <input type="date" id="purchaseDate" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Price (ETB)</label>
+                            <input type="number" id="price" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Quantity</label>
+                            <input type="number" id="quantity" required min="1">
+                        </div>
+                        <div class="input-group">
+                            <label>Availability</label>
+                            <select id="availability">
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-save"><i class="fa-solid fa-check"></i> Save Book</button>
+                        <button type="reset" class="btn-reset">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+<form id="addBookForm">
+    <input type="text" id="title">
+    <button type="submit">Save Book</button>
+</form>
+
+    <script src="addbook.js"></script>
+</body>
+</html>

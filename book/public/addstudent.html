@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abrehot Ethiopia - Add Student</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <i class="fa-solid fa-book-open"></i>
+            <span>Abrehot Ethiopia</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="addbook.html"><i class="fa-solid fa-plus"></i> Add Books</a></li>
+            <li><a href="issuebook.html"><i class="fa-solid fa-hand-holding-book"></i> Issue Books</a></li>
+            <li><a href="return.html"><i class="fa-solid fa-rotate-left"></i> Return Books</a></li>
+            <li class="active"><a href="addstudent.html"><i class="fa-solid fa-user-plus"></i> Add Student</a></li>
+            <li><a href="viewstudent.html"><i class="fa-solid fa-users"></i> View Student</a></li>
+            <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h2>Student Membership Registration</h2>
+            <div class="user-info">
+                <span>New Enrollment</span>
+            </div>
+        </header>
+
+        <section class="form-container">
+            <div class="card form-card">
+                <div class="card-header" style="background: #2ecc71;">
+                    <h3><i class="fa-solid fa-id-card"></i> Student Personal Details</h3>
+                </div>
+                <form id="addStudentForm">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>Enrollment No (Unique ID)</label>
+                            <input type="text" id="enrollmentNo" required placeholder="e.g. ETS/100/15">
+                        </div>
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <input type="text" id="fullName" required placeholder="e.g. Abebe Kebede">
+                        </div>
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <input type="email" id="email" required placeholder="student@university.edu.et">
+                        </div>
+                        <div class="input-group">
+                            <label>Contact Number</label>
+                            <input type="tel" id="contactNo" required placeholder="+251-9...">
+                        </div>
+                        <div class="input-group">
+                            <label>Department</label>
+                            <select id="department">
+                                <option value="Computer Science">Computer Science</option>
+                                <option value="Information Systems">Information Systems</option>
+                                <option value="Engineering">Engineering</option>
+                                <option value="Business">Business</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Semester</label>
+                            <select id="semester">
+                                <option value="1st Year - Sem 1">1st Year - Sem 1</option>
+                                <option value="1st Year - Sem 2">1st Year - Sem 2</option>
+                                <option value="2nd Year - Sem 1">2nd Year - Sem 1</option>
+                                <option value="2nd Year - Sem 2">2nd Year - Sem 2</option>
+                                <option value="3rd Year - Sem 1">3rd Year - Sem 1</option>
+                                <option value="4th Year+">4th Year+</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-save" style="background: #2ecc71;">
+                            <i class="fa-solid fa-user-check"></i> Register Student
+                        </button>
+                        <button type="reset" class="btn-reset">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="addstudent.js"></script>
+</body>
+</html>
